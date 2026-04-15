@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoVolt | Sustainable Solar Solutions</title>
+    <!-- External Dependencies -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Local External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-amber-500 rounded-lg flex items-center justify-center text-white text-2xl">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <span class="text-2xl font-bold tracking-tight text-slate-800">Eco<span class="text-amber-500">Volt</span></span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="hover:text-amber-500 font-medium transition">Home</a>
+                    <a href="#solutions" class="hover:text-amber-500 font-medium transition">Solutions</a>
+                    <a href="#calculator" class="hover:text-amber-500 font-medium transition">Calculator</a>
+                    <a href="#contact" class="bg-amber-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-amber-600 transition shadow-lg shadow-amber-500/20">Free Quote</a>
+                </div>
+
+                <!-- Mobile Toggle -->
+                <button class="md:hidden text-2xl" id="menuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-b px-4 py-6 space-y-4">
+            <a href="#home" class="block text-lg">Home</a>
+            <a href="#solutions" class="block text-lg">Solutions</a>
+            <a href="#calculator" class="block text-lg">Calculator</a>
+            <a href="#contact" class="block text-lg text-amber-500 font-bold">Get a Quote</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient h-screen flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-2xl">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    Power Your Future With <span class="text-amber-400">Clean Energy</span>
+                </h1>
+                <p class="text-xl text-slate-200 mb-8 leading-relaxed">
+                    Slash your electricity bills by up to 90% while helping the planet. Premium solar installations with 25-year warranties.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#calculator" class="bg-amber-500 text-white px-8 py-4 rounded-xl font-bold text-center text-lg hover:bg-amber-600 transition flex items-center justify-center">
+                        Calculate Savings <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#solutions" class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-8 py-4 rounded-xl font-bold text-center text-lg hover:bg-white/20 transition">
+                        Our Solutions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <div class="bg-white py-12 border-b">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 opacity-50 grayscale hover:grayscale-0 transition duration-500">
+            <div class="flex justify-center items-center font-bold text-xl"><i class="fas fa-certificate mr-2"></i> ISO 9001</div>
+            <div class="flex justify-center items-center font-bold text-xl"><i class="fas fa-shield-alt mr-2"></i> NABCEP Certified</div>
+            <div class="flex justify-center items-center font-bold text-xl"><i class="fas fa-leaf mr-2"></i> Green Partner</div>
+            <div class="flex justify-center items-center font-bold text-xl"><i class="fas fa-award mr-2"></i> Industry Leader</div>
+        </div>
+    </div>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-amber-500 font-bold tracking-widest uppercase mb-4 text-sm">Our Expertise</h2>
+                <h3 class="text-4xl font-bold text-slate-900">Solar Solutions for Every Need</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Residential -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border card-reveal">
+                    <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Residential Solar</h4>
+                    <p class="text-slate-600 mb-6 leading-relaxed">Custom energy systems designed specifically for your home and family needs.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-green-500 mr-2 text-sm"></i> Zero upfront options</li>
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-green-500 mr-2 text-sm"></i> 25-Year Warranty</li>
+                    </ul>
+                </div>
+
+                <!-- Commercial -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border card-reveal">
+                    <div class="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Commercial Solar</h4>
+                    <p class="text-slate-600 mb-6 leading-relaxed">Lower operational costs for your business with high-efficiency arrays.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-green-500 mr-2 text-sm"></i> Tax Incentive Guidance</li>
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-green-500 mr-2 text-sm"></i> Rapid ROI Models</li>
+                    </ul>
+                </div>
+
+                <!-- Storage -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border card-reveal">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-battery-full"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Battery Storage</h4>
+                    <p class="text-slate-600 mb-6 leading-relaxed">Store excess energy for nighttime use and emergency backup.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-green-500 mr-2 text-sm"></i> Tesla Powerwall Installer</li>
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-green-500 mr-2 text-sm"></i> Instant Backup Power</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Savings Calculator Section -->
+    <section id="calculator" class="py-24 bg-slate-900 text-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-amber-400 font-bold tracking-widest uppercase mb-4 text-sm">ROI Estimator</h2>
+                    <h3 class="text-4xl font-bold mb-6">See How Much You Can Save</h3>
+                    <div class="space-y-8">
+                        <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                            <label class="block text-slate-300 mb-4 font-medium">Monthly Utility Bill: $<span id="billVal">150</span></label>
+                            <input type="range" id="billInput" min="50" max="1000" value="150" class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-amber-500">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-white/5 p-4 rounded-xl border border-white/10 text-center">
+                                <p class="text-slate-400 text-xs uppercase font-bold mb-1">Yearly Savings</p>
+                                <p class="text-2xl font-bold text-emerald-400" id="yearSave">$1,620</p>
+                            </div>
+                            <div class="bg-white/5 p-4 rounded-xl border border-white/10 text-center">
+                                <p class="text-slate-400 text-xs uppercase font-bold mb-1">CO2 Offset (Tons)</p>
+                                <p class="text-2xl font-bold text-blue-400" id="co2Val">3.2</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white text-slate-900 p-8 rounded-3xl shadow-2xl">
+                    <h4 class="text-xl font-bold mb-6">Your 20-Year Summary</h4>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-end">
+                            <span class="text-slate-500">Total Savings</span>
+                            <span class="text-4xl font-bold text-slate-900" id="totalSave">$32,400</span>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full py-4 bg-slate-900 text-white rounded-xl font-bold hover:bg-slate-800 transition">Get Accurate Quote</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-12 bg-slate-50">
+                    <h3 class="text-3xl font-bold mb-6">Ready to make the switch?</h3>
+                    <p class="text-slate-600 mb-8">Detailed roof analysis within 24 hours.</p>
+                </div>
+                <div class="md:w-1/2 p-12 bg-white">
+                    <form id="quoteForm" class="space-y-4">
+                        <input type="text" class="w-full p-3 bg-slate-50 border rounded-lg" placeholder="Name">
+                        <input type="email" class="w-full p-3 bg-slate-50 border rounded-lg" placeholder="Email">
+                        <button type="submit" class="w-full py-4 bg-amber-500 text-white rounded-lg font-bold">Submit Request</button>
+                    </form>
+                    <div id="successMsg" class="hidden text-center p-8 text-emerald-600 font-bold">Request Received!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Footer -->
+    <footer class="bg-slate-900 text-white pt-16 pb-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <!-- Branding & About -->
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-8 h-8 bg-amber-500 rounded flex items-center justify-center text-white">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight">Eco<span class="text-amber-500">Volt</span></span>
+                    </div>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        Leading the charge in sustainable energy solutions. We help homeowners and businesses transition to clean, affordable solar power.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div>
+                    <h5 class="font-bold text-lg mb-6">Solutions</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="#solutions" class="hover:text-amber-500 transition">Residential Solar</a></li>
+                        <li><a href="#solutions" class="hover:text-amber-500 transition">Commercial Solar</a></li>
+                        <li><a href="#solutions" class="hover:text-amber-500 transition">Battery Storage</a></li>
+                        <li><a href="#" class="hover:text-amber-500 transition">Solar Maintenance</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company Links -->
+                <div>
+                    <h5 class="font-bold text-lg mb-6">Company</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="#" class="hover:text-amber-500 transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-amber-500 transition">Our Process</a></li>
+                        <li><a href="#" class="hover:text-amber-500 transition">Success Stories</a></li>
+                        <li><a href="#" class="hover:text-amber-500 transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h5 class="font-bold text-lg mb-6">Get in Touch</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-amber-500"></i>
+                            <span>123 Solar Way, Sunshine City, CA 90210</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-amber-500"></i>
+                            <span>1-800-SOLAR-NOW</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-amber-500"></i>
+                            <span>contact@ecovolt.solar</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/5 text-center text-slate-500 text-sm">
+                <p>&copy; 2026 EcoVolt Solar Energy Systems. All rights reserved. Made with <i class="fas fa-heart text-red-500 mx-1"></i> for the Planet.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
